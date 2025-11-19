@@ -14,7 +14,10 @@ class PageAccueil extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text("Bienvenue sur la page d'accueil !"),
+              Text("Bienvenue sur la page d'accueil de leandre Manizan !"),
+
+              SizedBox(height: 20,),
+
               ElevatedButton(
           onPressed: () {
             Navigator.push(
@@ -22,8 +25,12 @@ class PageAccueil extends StatelessWidget {
               MaterialPageRoute(builder: (context) => PageInfos()),
               );
             },
-              child: Text("Allez à la page infos"),
+              child: Text("Allez à la page infos",
+              style: TextStyle(color: const Color.fromARGB(255, 10, 214, 149))),
             ),
+
+            SizedBox(height: 20,),
+
             ElevatedButton(
           onPressed: () {
             Navigator.push(
@@ -31,7 +38,9 @@ class PageAccueil extends StatelessWidget {
               MaterialPageRoute(builder: (context) => PageProfil()),
               );
             },
-              child: Text("Allez à la page profil"),
+              child: Text("Allez à la page profil",
+              style: TextStyle(color: const Color.fromARGB(255, 22, 167, 215))),
+              
             ),
         ],
       ),
